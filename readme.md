@@ -97,5 +97,3 @@ The output window shows:
 ## License
 
 This project is for academic and research purposes related to fire-safety and surveillance. 
-
-````
